@@ -11,3 +11,5 @@ The intended audience of these cards are 18+, so please do not include minors in
 
 # Have fun!
 Once the mod is complete, I'll post the link to the Steam Workshop here.
+
+And yes, the misspell of controversy is intended.
